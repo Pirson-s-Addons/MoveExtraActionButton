@@ -25,14 +25,18 @@
 - Marco azul para mover el botón de acción extra (`/eab`).
 - Solo en Mists Classic: marco naranja para mover la barra de poder alternativo (`PlayerPowerBarAlt`) (`/eap`).
 - El botón se vuelve a anclar al marco al entrar al juego, al salir de combate y cada vez que se actualizan la barra de acción extra, el vehículo o la barra de poder alternativo.
-- Nunca toca marcos protegidos en combate (en Mists Classic tampoco se pueden arrastrar ni mostrar/ocultar los marcos en combate).
+- Cambia el tamaño del botón o de la barra, y vuelve a la posición y el tamaño por defecto con un comando.
+- La posición y el tamaño se guardan.
+- Nunca toca marcos protegidos en combate (tampoco se pueden arrastrar ni mostrar/ocultar los marcos).
 - Textos y ayuda traducidos a 20 idiomas.
 
 ## Uso
 
 - `/eab` — muestra u oculta el marco del botón de acción extra. Arrástralo con el botón izquierdo del ratón.
 - `/eap` — muestra u oculta el marco de la barra de poder alternativo (Mists Classic).
-- `/eab help` o `/eap help` — lista los comandos (Mists Classic).
+- `/eab scale 1.5` o `/eap scale 1.5` — cambia su tamaño, de 0.5 a 3.
+- `/eab reset` o `/eap reset` — posición y tamaño por defecto.
+- `/eab help` o `/eap help` — lista los comandos.
 
 ## Instalación
 
@@ -44,7 +48,7 @@
 
 ## Notas
 
-- No tiene opciones ni variables guardadas: el marco es un marco movible normal, así que su posición la guarda el propio juego en su disposición de marcos.
+- No tiene ventana de opciones: todo se hace con los comandos de arriba. La posición y el tamaño valen para todos tus personajes.
 
 **Autor**: Pirson · [GitHub](https://github.com/Pirson-s-Addons) · [CurseForge](https://www.curseforge.com/members/pirson/projects) · Licencia MIT
 

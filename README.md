@@ -25,14 +25,18 @@
 - Blue mover frame for the Extra Action Button (`/eab`).
 - Mists Classic only: orange mover frame for the Alternate Power Bar (`PlayerPowerBarAlt`) (`/eap`).
 - The button is re-anchored to the mover on login, after combat and whenever the extra action bar, vehicle or alternate power bar updates.
-- Never touches protected frames during combat (in Mists Classic the movers can't be dragged or toggled in combat either).
+- Change the size of the button or bar, and go back to the default position and size with one command.
+- Your position and size are saved.
+- Never touches protected frames during combat (the movers can't be dragged or toggled in combat either).
 - Labels and help translated into 20 languages.
 
 ## Usage
 
 - `/eab` — show or hide the Extra Action Button mover. Drag it with the left mouse button.
 - `/eap` — show or hide the Alternate Power Bar mover (Mists Classic).
-- `/eab help` or `/eap help` — list the commands (Mists Classic).
+- `/eab scale 1.5` or `/eap scale 1.5` — change its size, from 0.5 to 3.
+- `/eab reset` or `/eap reset` — default position and size.
+- `/eab help` or `/eap help` — list the commands.
 
 ## Installation
 
@@ -44,7 +48,7 @@
 
 ## Notes
 
-- There are no options and no saved variables: the mover is a regular movable frame, so its position is kept by the game's own frame layout.
+- There is no options window: everything is done with the commands above. Position and size are shared by all your characters.
 
 <br/>
 

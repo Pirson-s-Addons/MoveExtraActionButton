@@ -1,7 +1,8 @@
 ## Interface: 20505, 20506, 50500, 50501, 50502, 50503, 50504
-## Version: 1.05
+## Version: 1.06
 ## Author: Pirson
 ## LoadOnDemand: 0
+## SavedVariables: MoveExtraActionButtonDB
 
 ## IconTexture: Interface\AddOns\MoveExtraActionButton\img\eab-logo
 ## Title: |cffd597ffMove Extra Action Button|r
@@ -125,5 +126,4 @@ Locales/hiIN.lua
 Locales/thTH.lua
 Locales/viVN.lua
 Locales/csCZ.lua
-Core/TBC.lua
-Core/MoP.lua
+Core/Movers.lua
